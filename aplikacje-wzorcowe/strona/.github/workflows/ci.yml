@@ -1,0 +1,37 @@
+# Kontrola i build strony z przepisami. Zadanie uruchamia tool/ci.sh,
+# ten sam skrypt co lokalnie, i zostawia build/web jako artefakt.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Flutter 3.50.2
+        run: |
+          git clone --depth 1 -b 3.50.2 https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter"
+          echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+      - run: flutter --version
+      - name: Kontrola
+        run: tool/ci.sh kontrola
+      - name: Build i próba serwera
+        run: tool/ci.sh build
+      - uses: actions/upload-artifact@v7
+        with:
+          name: strona-web
+          path: build/web
+          if-no-files-found: error

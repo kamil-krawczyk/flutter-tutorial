@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Notepad
+Name[pl]=Notatnik
+Comment=Edit text and Markdown notes
+Comment[pl]=Edycja notatek tekstowych i Markdown
+Exec=pulpit
+Icon=pl.tutorial.pulpit
+Terminal=false
+Categories=Utility;TextEditor;
+StartupWMClass=pl.tutorial.pulpit

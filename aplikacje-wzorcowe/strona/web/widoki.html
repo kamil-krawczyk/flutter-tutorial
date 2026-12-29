@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>Plan obiadów</title>
+  <!-- Jedna aplikacja Fluttera, kilka widoków w różnych miejscach strony
+       (moduł 2.2). Każdy element widoku musi mieć wysokość. -->
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+    .kalkulator { height: 64px; }
+  </style>
+</head>
+<body>
+  <h1>Plan obiadów</h1>
+  <h2>Poniedziałek: zupa dyniowa</h2>
+  <div class="kalkulator" data-start="2"></div>
+  <p>Wybrano: <output>2</output></p>
+  <h2>Wtorek: placki z cukinii</h2>
+  <div class="kalkulator" data-start="6"></div>
+  <p>Wybrano: <output>6</output></p>
+  <p>
+    <button id="wszystkie">Wszystko na 4 porcje</button>
+    <button id="usun">Usuń wtorek</button>
+  </p>
+  <script>
+    const widoki = new Map(); // element strony → viewId
+
+    window.osadzenie = {
+      config: { multiViewEnabled: true },
+      // Wywoływane po starcie aplikacji; app to obiekt z addView i removeView.
+      poStarcie(app) {
+        for (const host of document.querySelectorAll('.kalkulator')) {
+          const viewId = app.addView({
+            hostElement: host,
+            initialData: { porcje: Number(host.dataset.start) },
+          });
+          widoki.set(host, viewId);
+          // Flutter → strona.
+          host.addEventListener('porcje', (zdarzenie) => {
+            host.nextElementSibling.querySelector('output').value = zdarzenie.detail;
+          });
+        }
+        document.querySelector('#usun').onclick = () => {
+          const wtorek = document.querySelectorAll('.kalkulator')[1];
+          app.removeView(widoki.get(wtorek));
+          widoki.delete(wtorek);
+        };
+      },
+    };
+
+    // Strona → Flutter: zdarzenie „ustaw-porcje” na elemencie każdego widoku.
+    document.querySelector('#wszystkie').onclick = () => {
+      for (const host of widoki.keys()) {
+        host.dispatchEvent(new CustomEvent('ustaw-porcje', { detail: 4 }));
+      }
+    };
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+# Plik: analysis_options.yaml
+include: package:lints/recommended.yaml

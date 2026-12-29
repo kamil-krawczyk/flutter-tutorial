@@ -1,0 +1,58 @@
+# Kontrola i paczki notatnika: .dmg z macOS, .deb dla x86_64 i arm64.
+# Każde zadanie uruchamia tool/ci.sh, ten sam skrypt co lokalnie.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  macos:
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - name: Flutter 3.50.2
+        run: |
+          git clone --depth 1 -b 3.50.2 https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter"
+          echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+      - run: flutter --version
+      - name: Kontrola
+        run: tool/ci.sh kontrola
+      - name: Paczka .dmg
+        run: tool/ci.sh paczka
+      - uses: actions/upload-artifact@v7
+        with:
+          name: pulpit-macos
+          path: build/macos/pulpit-*.dmg
+          if-no-files-found: error
+
+  linux:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - name: Obraz z tool/linux.Containerfile
+        run: docker build -t pulpit-linux -f tool/linux.Containerfile tool
+      - name: Kontrola
+        run: docker run --rm -v "$PWD:/app" -w /app pulpit-linux tool/ci.sh kontrola
+      - name: Paczka .deb
+        run: docker run --rm -v "$PWD:/app" -w /app pulpit-linux tool/ci.sh paczka
+      - uses: actions/upload-artifact@v7
+        with:
+          name: pulpit-${{ matrix.runner }}
+          path: build/linux/pulpit_*.deb
+          if-no-files-found: error

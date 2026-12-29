@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "zielona-dolina",
+  "nazwa": {"pl": "Zielona Dolina (marka klienta)", "en": "Green Valley (client brand)", "ar": "الوادي الأخضر (علامة العميل)"},
+  "paleta": {"kolor": "#2E7D32", "wariant": "fidelity", "kontrast": 0},
+  "role": {
+    "jasny": {"primary": "#1B5E20"},
+    "ciemny": {"primary": "#A5D6A7"}
+  },
+  "promienie": {"maly": 2, "duzy": 4},
+  "przyciski": "zaokraglone",
+  "gruboscTytulow": 700
+}

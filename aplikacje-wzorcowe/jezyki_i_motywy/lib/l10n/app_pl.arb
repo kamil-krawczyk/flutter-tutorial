@@ -1,0 +1,415 @@
+{
+  "@@locale": "pl",
+  "tytulAplikacji": "Języki i motywy",
+  "@tytulAplikacji": {"description": "Tytuł paska aplikacji i karty przeglądarki"},
+  "startPowitanie": "Projekt gotowy. Mów po polsku i po angielsku!",
+  "@startPowitanie": {"description": "Tekst pierwszego ekranu (moduł 0.2)"},
+  "wyborTytul": "Skąd ten język?",
+  "@wyborTytul": {"description": "Tytuł ekranu diagnostycznego wyboru języka (moduł 1.1)"},
+  "wyborPreferowane": "Języki systemu lub przeglądarki",
+  "@wyborPreferowane": {"description": "Etykieta listy języków użytkownika podanej przez platformę"},
+  "wyborWymuszony": "Wymuszony przez --dart-define=JEZYK",
+  "@wyborWymuszony": {"description": "Etykieta języka podanego przy uruchomieniu; nie tłumacz nazwy opcji"},
+  "wyborBrak": "brak",
+  "@wyborBrak": {"description": "Wartość, gdy języka nie wymuszono"},
+  "wyborObslugiwane": "Języki aplikacji (supportedLocales)",
+  "@wyborObslugiwane": {"description": "Etykieta listy języków, które zna aplikacja; nie tłumacz nazwy w nawiasie"},
+  "wyborWybrany": "Wybrany język (Localizations.localeOf)",
+  "@wyborWybrany": {"description": "Etykieta języka, który wybrał Flutter; nie tłumacz nazwy w nawiasie"},
+  "wyborJezykTekstow": "Język tekstów (AppLocalizations.localeName)",
+  "@wyborJezykTekstow": {"description": "Etykieta języka wygenerowanej klasy tłumaczeń; nie tłumacz nazwy w nawiasie"},
+  "wyborData": "Krótka data (MaterialLocalizations)",
+  "@wyborData": {"description": "Etykieta daty 24 grudnia 2026 w krótkim formacie wybranego języka"},
+  "arbTytul": "Dziennik zespołu",
+  "@arbTytul": {"description": "Tytuł ekranu z dziennikiem zdarzeń zespołu (moduł 1.2)"},
+  "arbSekcjaZdarzenia": "Zdarzenia",
+  "@arbSekcjaZdarzenia": {"description": "Nagłówek listy zdarzeń: kto co zrobił"},
+  "arbSekcjaCzas": "Czas pracy",
+  "@arbSekcjaCzas": {"description": "Nagłówek listy zarejestrowanego czasu pracy"},
+  "arbSekcjaProjekt": "Projekt",
+  "@arbSekcjaProjekt": {"description": "Nagłówek sekcji z datą zmiany i budżetem projektu"},
+  "arbZamknalProjekt": "{rodzaj, select, zenski{{kto} zamknęła projekt {projekt}} meski{{kto} zamknął projekt {projekt}} other{Ktoś zamknął projekt {projekt}}}",
+  "@arbZamknalProjekt": {
+    "description": "Zdarzenie w dzienniku: osoba zamknęła projekt. Gdy autor jest nieznany (konto usunięte), kto jest pusty.",
+    "placeholders": {
+      "kto": {"type": "String", "example": "Ala"},
+      "rodzaj": {"type": "String", "description": "zenski, meski albo nieznany", "x-wartosci": ["zenski", "meski", "nieznany"]},
+      "projekt": {"type": "String", "example": "Strona"}
+    }
+  },
+  "arbDodalZadania": "{rodzaj, select, zenski{{kto} dodała {liczba, plural, one{jedno zadanie} few{{liczba} zadania} many{{liczba} zadań} other{{liczba} zadania}}} meski{{kto} dodał {liczba, plural, one{jedno zadanie} few{{liczba} zadania} many{{liczba} zadań} other{{liczba} zadania}}} other{Ktoś dodał {liczba, plural, one{jedno zadanie} few{{liczba} zadania} many{{liczba} zadań} other{{liczba} zadania}}}}",
+  "@arbDodalZadania": {
+    "description": "Zdarzenie w dzienniku: osoba dodała zadania. Gdy autor jest nieznany (konto usunięte), kto jest pusty.",
+    "placeholders": {
+      "kto": {"type": "String", "example": "Ala"},
+      "rodzaj": {"type": "String", "description": "zenski, meski albo nieznany", "x-wartosci": ["zenski", "meski", "nieznany"]},
+      "liczba": {"type": "int", "format": "decimalPattern", "example": "3"}
+    }
+  },
+  "arbCzasPracy": "Zarejestrowano {godziny, plural, one{{godziny} godzinę} few{{godziny} godziny} many{{godziny} godzin} other{{godziny} godziny}} pracy",
+  "@arbCzasPracy": {
+    "description": "Ile godzin pracy zapisano; godziny mogą być ułamkiem (1,5)",
+    "placeholders": {
+      "godziny": {"type": "num", "format": "decimalPattern", "example": "1.5"}
+    }
+  },
+  "arbOstatniaZmiana": "Ostatnia zmiana: {kiedy}",
+  "@arbOstatniaZmiana": {
+    "description": "Data i godzina ostatniej zmiany w projekcie",
+    "placeholders": {
+      "kiedy": {"type": "DateTime", "format": "yMMMd+jm"}
+    }
+  },
+  "arbBudzet": "Budżet projektu: {kwota}",
+  "@arbBudzet": {
+    "description": "Budżet projektu w złotych, w skrócie (np. 1,25 mln zł)",
+    "placeholders": {
+      "kwota": {
+        "type": "int",
+        "format": "compactSimpleCurrency",
+        "optionalParameters": {"name": "PLN"}
+      }
+    }
+  },
+  "arbUkonczono": "{wszystkie, plural, one{Ukończono {ukonczone} z {wszystkie} zadania} few{Ukończono {ukonczone} z {wszystkie} zadań} many{Ukończono {ukonczone} z {wszystkie} zadań} other{Ukończono {ukonczone} z {wszystkie} zadania}}",
+  "@arbUkonczono": {
+    "description": "Postęp projektu: ile zadań z wszystkich ukończono (ćwiczenie modułu 1.2)",
+    "placeholders": {
+      "ukonczone": {"type": "int", "example": "3"},
+      "wszystkie": {"type": "int", "example": "5"}
+    }
+  },
+  "formatyTytul": "Formaty w dzienniku",
+  "@formatyTytul": {"description": "Tytuł ekranu z formatami dat, liczb i tekstu (moduł 1.3)"},
+  "formatySekcjaDaty": "Daty i godziny",
+  "@formatySekcjaDaty": {"description": "Nagłówek sekcji z datami i godzinami"},
+  "formatySekcjaKiedy": "Kiedy to było?",
+  "@formatySekcjaKiedy": {"description": "Nagłówek sekcji z czasem względnym (np. 3 dni temu)"},
+  "formatySekcjaLiczby": "Liczby i kwoty",
+  "@formatySekcjaLiczby": {"description": "Nagłówek sekcji z liczbami, procentami i kwotami"},
+  "formatySekcjaTekst": "Tekst",
+  "@formatySekcjaTekst": {"description": "Nagłówek sekcji z sortowaniem i wielkimi literami"},
+  "formatyDataPelna": "Data pełna (yMMMMEEEEd)",
+  "@formatyDataPelna": {"description": "Etykieta daty w formacie pełnym; nie tłumacz nazwy w nawiasie"},
+  "formatyDataKrotka": "Data krótka (yMd)",
+  "@formatyDataKrotka": {"description": "Etykieta daty w formacie liczbowym; nie tłumacz nazwy w nawiasie"},
+  "formatyMiesiac": "Miesiąc (yMMMM, wielka litera)",
+  "@formatyMiesiac": {"description": "Etykieta nazwy miesiąca z rokiem, np. nagłówek kalendarza; nie tłumacz nazwy w nawiasie"},
+  "formatyGodzinaIntl": "Godzina (DateFormat.jm)",
+  "@formatyGodzinaIntl": {"description": "Etykieta godziny sformatowanej przez intl; nie tłumacz nazwy w nawiasie"},
+  "formatyGodzinaMaterial": "Godzina (TimeOfDay.format)",
+  "@formatyGodzinaMaterial": {"description": "Etykieta godziny sformatowanej przez Material z ustawieniem 24 h systemu; nie tłumacz nazwy w nawiasie"},
+  "formatyUtcBezZmiany": "Godzina z serwera w UTC, bez toLocal()",
+  "@formatyUtcBezZmiany": {"description": "Etykieta antyprzykładu: godzina UTC pokazana bez zamiany na czas lokalny"},
+  "formatyUtcLokalnie": "Godzina z serwera po toLocal()",
+  "@formatyUtcLokalnie": {"description": "Etykieta godziny z serwera zamienionej na czas lokalny"},
+  "formatyPrzedChwila": "przed chwilą",
+  "@formatyPrzedChwila": {"description": "Czas względny: mniej niż minuta temu"},
+  "formatyMinutTemu": "{minuty, plural, one{minutę temu} few{{minuty} minuty temu} many{{minuty} minut temu} other{{minuty} minuty temu}}",
+  "@formatyMinutTemu": {
+    "description": "Czas względny w minutach (1–59)",
+    "placeholders": {"minuty": {"type": "int"}}
+  },
+  "formatyGodzinTemu": "{godziny, plural, one{godzinę temu} few{{godziny} godziny temu} many{{godziny} godzin temu} other{{godziny} godziny temu}}",
+  "@formatyGodzinTemu": {
+    "description": "Czas względny w godzinach, tego samego dnia",
+    "placeholders": {"godziny": {"type": "int"}}
+  },
+  "formatyDniTemu": "{dni, plural, one{dzień temu} few{{dni} dni temu} many{{dni} dni temu} other{{dni} dnia temu}}",
+  "@formatyDniTemu": {
+    "description": "Czas względny w dniach kalendarzowych (2–6)",
+    "placeholders": {"dni": {"type": "int"}}
+  },
+  "formatyWczoraj": "wczoraj",
+  "@formatyWczoraj": {"description": "Czas względny: poprzedni dzień kalendarzowy"},
+  "formatyLiczba": "Liczba (decimalPattern)",
+  "@formatyLiczba": {"description": "Etykieta liczby z separatorami; nie tłumacz nazwy w nawiasie"},
+  "formatyProcent": "Postęp (percentPattern)",
+  "@formatyProcent": {"description": "Etykieta procentu ukończenia projektu; nie tłumacz nazwy w nawiasie"},
+  "formatyKwotaPln": "Budżet w złotych (currency)",
+  "@formatyKwotaPln": {"description": "Etykieta kwoty w PLN z kodem waluty; nie tłumacz nazwy w nawiasie"},
+  "formatyKwotaEur": "Budżet w euro (simpleCurrency)",
+  "@formatyKwotaEur": {"description": "Etykieta kwoty w EUR z symbolem waluty; nie tłumacz nazwy w nawiasie"},
+  "formatyKompakt": "Budżet w skrócie (compactSimpleCurrency)",
+  "@formatyKompakt": {"description": "Etykieta kwoty w skrócie (np. 1,2 mln zł); nie tłumacz nazwy w nawiasie"},
+  "formatySortowanieKod": "Sortowanie przez compareTo",
+  "@formatySortowanieKod": {"description": "Etykieta listy imion posortowanej według kodów znaków"},
+  "formatySortowaniePolskie": "Sortowanie po polsku",
+  "@formatySortowaniePolskie": {"description": "Etykieta listy imion posortowanej według polskiego alfabetu"},
+  "formatyWielkie": "Wielkie litery (toUpperCase)",
+  "@formatyWielkie": {"description": "Etykieta przykładów zamiany na wielkie litery; nie tłumacz nazwy w nawiasie"},
+  "przelaczTytul": "Język aplikacji",
+  "@przelaczTytul": {"description": "Tytuł ekranu wyboru języka (moduł 1.4)"},
+  "przelaczJakWSystemie": "Jak w systemie",
+  "@przelaczJakWSystemie": {"description": "Wybór języka: taki jak w systemie lub przeglądarce"},
+  "przelaczTeraz": "Teraz: {jezyk}",
+  "@przelaczTeraz": {
+    "description": "Podpis pod „Jak w systemie”: który język daje dziś system",
+    "placeholders": {"jezyk": {"type": "String", "example": "English"}}
+  },
+  "przelaczNazwaJezyka": "Polski",
+  "@przelaczNazwaJezyka": {"description": "Nazwa TEGO języka zapisana w nim samym (nie tłumacz na inny język)"},
+  "przelaczJezyk": "{kod, select, pl{polski} en{angielski} ar{arabski} other{{kod}}}",
+  "@przelaczJezyk": {
+    "description": "Nazwa języka o podanym kodzie w języku tego pliku",
+    "placeholders": {"kod": {"type": "String", "example": "en"}}
+  },
+  "przelaczNotatka": "Notatka do dziennika",
+  "@przelaczNotatka": {"description": "Etykieta pola tekstowego; jego treść ma przetrwać zmianę języka"},
+  "przelaczPodglad": "W innych językach",
+  "@przelaczPodglad": {"description": "Nagłówek podglądu przykładowego zdarzenia w pozostałych językach"},
+  "przelaczSekcjaStan": "Co widzi aplikacja",
+  "@przelaczSekcjaStan": {"description": "Nagłówek sekcji diagnostycznej"},
+  "przelaczJezykiSystemu": "Języki systemu (didChangeLocales)",
+  "@przelaczJezykiSystemu": {"description": "Etykieta listy języków systemu; nie tłumacz nazwy w nawiasie"},
+  "przelaczWybrany": "Język aplikacji (Localizations.localeOf)",
+  "@przelaczWybrany": {"description": "Etykieta języka, którego używa aplikacja; nie tłumacz nazwy w nawiasie"},
+  "przelaczIntl": "Domyślny język intl (Intl.defaultLocale)",
+  "@przelaczIntl": {"description": "Etykieta globalnego języka pakietu intl; nie tłumacz nazwy w nawiasie"},
+  "rtlTytul": "Od prawej do lewej",
+  "@rtlTytul": {"description": "Tytuł ekranu z układem od prawej do lewej (moduł 1.5)"},
+  "rtlSekcjaLiczbaMnoga": "Liczba mnoga",
+  "@rtlSekcjaLiczbaMnoga": {"description": "Nagłówek listy zdarzeń z różnymi liczbami zadań"},
+  "rtlSekcjaUklad": "Układ: fizyczny i logiczny",
+  "@rtlSekcjaUklad": {"description": "Nagłówek sekcji porównującej odstępy left/right i start/end"},
+  "rtlFizyczny": "Odstęp z lewej (EdgeInsets.only)",
+  "@rtlFizyczny": {"description": "Przykład odstępu zawsze z lewej strony; nie tłumacz nazwy w nawiasie"},
+  "rtlLogiczny": "Odstęp od początku (EdgeInsetsDirectional)",
+  "@rtlLogiczny": {"description": "Przykład odstępu od początku tekstu (z prawej w arabskim); nie tłumacz nazwy w nawiasie"},
+  "rtlSekcjaIkony": "Ikony",
+  "@rtlSekcjaIkony": {"description": "Nagłówek sekcji ikon kierunkowych"},
+  "rtlOdbita": "odbita w piśmie od prawej do lewej",
+  "@rtlOdbita": {"description": "Podpis ikony, która odwraca się w języku pisanym od prawej do lewej"},
+  "rtlNieOdbita": "zawsze taka sama",
+  "@rtlNieOdbita": {"description": "Podpis ikony, która nie odwraca się w żadnym języku"},
+  "rtlSekcjaTekst": "Tekst mieszany",
+  "@rtlSekcjaTekst": {"description": "Nagłówek sekcji z tekstem w dwóch kierunkach pisma"},
+  "rtlBezIzolacji": "Nazwa projektu wstawiona wprost",
+  "@rtlBezIzolacji": {"description": "Etykieta zdania, do którego wstawiono nazwę projektu bez znaków izolacji"},
+  "rtlZIzolacja": "Nazwa projektu w izolacji (FSI…PDI)",
+  "@rtlZIzolacja": {"description": "Etykieta zdania z nazwą projektu otoczoną znakami izolacji kierunku; nie tłumacz skrótów w nawiasie"},
+  "rtlSekcjaCyfry": "Cyfry",
+  "@rtlSekcjaCyfry": {"description": "Nagłówek sekcji z liczbami i datami w różnych wariantach arabskiego"},
+  "webTytul": "Język w adresie",
+  "@webTytul": {"description": "Tytuł strony startowej przykładu z językiem w adresie URL (moduł 1.6)"},
+  "webTytulKarty": "{ekran} – Języki i motywy",
+  "@webTytulKarty": {
+    "description": "Tytuł karty przeglądarki: nazwa bieżącej strony i nazwa aplikacji",
+    "placeholders": {"ekran": {"type": "String", "example": "Dziennik zespołu"}}
+  },
+  "webAdres": "Adres strony (GoRouterState.uri)",
+  "@webAdres": {"description": "Etykieta bieżącego adresu w aplikacji; nie tłumacz nazwy w nawiasie"},
+  "webJezykiPrzegladarki": "Języki przeglądarki (navigator.languages)",
+  "@webJezykiPrzegladarki": {"description": "Etykieta listy języków z ustawień przeglądarki; nie tłumacz nazwy w nawiasie"},
+  "webBrakStrony": "Nie ma takiej strony",
+  "@webBrakStrony": {"description": "Tytuł strony dla nieznanego adresu"},
+  "webDoStartu": "Przejdź do strony startowej",
+  "@webDoStartu": {"description": "Przycisk na stronie nieznanego adresu"},
+  "procesTytul": "Teksty do tłumaczenia",
+  "@procesTytul": {"description": "Tytuł ekranu z listą języków i brakujących tłumaczeń", "x-ekran": "EkranProcesu, pasek aplikacji"},
+  "procesBrakuje": "{liczba, plural, =0{Wszystko przetłumaczone} one{Brakuje jednego tłumaczenia} few{Brakuje {liczba} tłumaczeń} many{Brakuje {liczba} tłumaczeń} other{Brakuje {liczba} tłumaczenia}}",
+  "@procesBrakuje": {
+    "description": "Podtytuł karty języka: ile tekstów czeka na tłumaczenie",
+    "x-ekran": "EkranProcesu, karta języka",
+    "placeholders": {"liczba": {"type": "int", "example": "3"}}
+  },
+  "procesOdrzuc": "Odrzuć",
+  "@procesOdrzuc": {"description": "Przycisk: odrzuć przesłane tłumaczenia", "x-ekran": "EkranProcesu, przyciski karty"},
+  "procesSzkic": "Zapisz szkic",
+  "@procesSzkic": {"description": "Przycisk: zapisz tłumaczenia bez wysyłania", "x-ekran": "EkranProcesu, przyciski karty"},
+  "procesWyslij": "Wyślij do tłumacza",
+  "@procesWyslij": {"description": "Przycisk: wyślij brakujące teksty tłumaczowi", "x-ekran": "EkranProcesu, przyciski karty"},
+  "serwerTytul": "Teksty z serwera",
+  "@serwerTytul": {"description": "Tytuł ekranu z tekstami pobieranymi z serwera (moduł 1.8)", "x-ekran": "EkranZSerwera, pasek aplikacji"},
+  "serwerPowitanie": "Witaj w dzienniku zespołu",
+  "@serwerPowitanie": {"description": "Powitanie nad listą zdarzeń; serwer może je zmienić", "x-ekran": "EkranZSerwera, pierwsza karta"},
+  "serwerZrodlo": "{zrodlo, select, serwer{Teksty z serwera, wersja {wersja}} pamiec{Teksty z pamięci podręcznej, wersja {wersja}} other{Teksty wbudowane w aplikację}}",
+  "@serwerZrodlo": {
+    "description": "Skąd pochodzą teksty ekranu: prosto z serwera, z zapisanej wcześniej kopii albo z aplikacji",
+    "x-ekran": "EkranZSerwera, pierwsza karta",
+    "placeholders": {
+      "zrodlo": {"type": "String", "description": "serwer, pamiec albo wbudowane", "x-wartosci": ["serwer", "pamiec", "wbudowane"]},
+      "wersja": {"type": "int", "example": "3"}
+    }
+  },
+  "serwerOdrzucone": "{liczba, plural, =0{Wszystkie teksty z serwera przyjęte} one{Odrzucono jeden tekst z serwera} few{Odrzucono {liczba} teksty z serwera} many{Odrzucono {liczba} tekstów z serwera} other{Odrzucono {liczba} tekstu z serwera}}",
+  "@serwerOdrzucone": {
+    "description": "Ile tekstów z serwera aplikacja odrzuciła przy sprawdzaniu",
+    "x-ekran": "EkranZSerwera, pierwsza karta",
+    "placeholders": {"liczba": {"type": "int", "example": "1"}}
+  },
+  "serwerPochodzenie": "{klucz}: {zrodlo, select, serwer{z serwera} other{wbudowany}}",
+  "@serwerPochodzenie": {
+    "description": "Podpis pod tekstem: nazwa klucza ARB i skąd pochodzi tekst",
+    "x-ekran": "EkranZSerwera, karty zdarzeń",
+    "placeholders": {
+      "klucz": {"type": "String", "example": "arbDodalZadania"},
+      "zrodlo": {"type": "String", "description": "serwer albo wbudowany", "x-wartosci": ["serwer", "wbudowany"]}
+    }
+  },
+  "anatomiaTytul": "Anatomia motywu",
+  "@anatomiaTytul": {"description": "Tytuł ekranu z budową motywu (moduł 2.1)", "x-ekran": "EkranAnatomii, pasek aplikacji"},
+  "anatomiaWariant": "Wariant palety",
+  "@anatomiaWariant": {"description": "Etykieta listy wariantów algorytmu palety; wartości listy to nazwy z API i się ich nie tłumaczy", "x-ekran": "EkranAnatomii, ustawienia"},
+  "anatomiaKontrast": "Poziom kontrastu: {poziom}",
+  "@anatomiaKontrast": {
+    "description": "Etykieta suwaka poziomu kontrastu palety, od -1 do 1",
+    "x-ekran": "EkranAnatomii, ustawienia",
+    "placeholders": {"poziom": {"type": "double", "format": "decimalPattern", "example": "0.5"}}
+  },
+  "anatomiaPodglad": "Podgląd z lokalnym motywem",
+  "@anatomiaPodglad": {"description": "Nagłówek części ekranu, która ma własny motyw zbudowany z wybranych ustawień", "x-ekran": "EkranAnatomii, podgląd"},
+  "anatomiaZapisz": "Zapisz",
+  "@anatomiaZapisz": {"description": "Przykładowy przycisk główny w podglądzie motywu", "x-ekran": "EkranAnatomii, podgląd"},
+  "anatomiaSzkic": "Szkic",
+  "@anatomiaSzkic": {"description": "Przykładowy przycisk tonalny w podglądzie motywu", "x-ekran": "EkranAnatomii, podgląd"},
+  "anatomiaAnuluj": "Anuluj",
+  "@anatomiaAnuluj": {"description": "Przykładowy przycisk z obrysem w podglądzie motywu", "x-ekran": "EkranAnatomii, podgląd"},
+  "anatomiaNiedostepny": "Niedostępny",
+  "@anatomiaNiedostepny": {"description": "Przykładowy wyłączony przycisk w podglądzie motywu", "x-ekran": "EkranAnatomii, podgląd"},
+  "tokenyTytul": "Statusy projektów",
+  "@tokenyTytul": {"description": "Tytuł ekranu z kartami projektów i ich statusami (moduł 2.2)", "x-ekran": "EkranStatusow, pasek aplikacji"},
+  "tokenyStatus": "{status, select, gotowe{Gotowe} wToku{W toku} zagrozone{Zagrożone} zablokowane{Zablokowane} other{Nieznany}}",
+  "@tokenyStatus": {
+    "description": "Krótka etykieta statusu projektu na kolorowym znaczniku",
+    "x-ekran": "EkranStatusow, karta projektu",
+    "placeholders": {"status": {"type": "String", "description": "status projektu", "x-wartosci": ["gotowe", "wToku", "zagrozone", "zablokowane"]}}
+  },
+  "animacjaTytul": "Motyw w locie",
+  "@animacjaTytul": {"description": "Tytuł ekranu z przełącznikiem trybu motywu (moduł 2.3)", "x-ekran": "EkranAnimacji, pasek aplikacji"},
+  "animacjaJasny": "Jasny",
+  "@animacjaJasny": {"description": "Segment przełącznika: jasny motyw", "x-ekran": "EkranAnimacji, przełącznik trybu"},
+  "animacjaCiemny": "Ciemny",
+  "@animacjaCiemny": {"description": "Segment przełącznika: ciemny motyw", "x-ekran": "EkranAnimacji, przełącznik trybu"},
+  "animacjaSystem": "Jak w systemie",
+  "@animacjaSystem": {"description": "Segment przełącznika: motyw według ustawień systemu lub przeglądarki", "x-ekran": "EkranAnimacji, przełącznik trybu"},
+  "animacjaBezAnimacji": "System prosi o ograniczenie animacji, więc motyw zmienia się od razu.",
+  "@animacjaBezAnimacji": {"description": "Informacja pod przełącznikiem, gdy system wyłączył animacje", "x-ekran": "EkranAnimacji, pod przełącznikiem"},
+  "akcentTytul": "Kolor akcentu",
+  "@akcentTytul": {"description": "Tytuł ekranu wyboru koloru akcentu (moduł 2.4)", "x-ekran": "EkranAkcentu, pasek aplikacji"},
+  "akcentKolory": "Kolor",
+  "@akcentKolory": {"description": "Nagłówek sekcji z próbkami kolorów", "x-ekran": "EkranAkcentu"},
+  "akcentKolor": "{nazwa, select, niebieski{Niebieski} turkusowy{Turkusowy} zielony{Zielony} zolty{Żółty} pomaranczowy{Pomarańczowy} czerwony{Czerwony} rozowy{Różowy} fioletowy{Fioletowy} szary{Szary} other{Kolor}}",
+  "@akcentKolor": {
+    "description": "Nazwa koloru próbki: podpowiedź po najechaniu i etykieta dla czytnika ekranu",
+    "x-ekran": "EkranAkcentu, próbki kolorów",
+    "placeholders": {"nazwa": {"type": "String", "x-wartosci": ["niebieski", "turkusowy", "zielony", "zolty", "pomaranczowy", "czerwony", "rozowy", "fioletowy", "szary"]}}
+  },
+  "akcentWlasnyKolor": "Własny kolor {kod}",
+  "@akcentWlasnyKolor": {
+    "description": "Podpowiedź próbki z kolorem spoza palety; kod to zapis szesnastkowy",
+    "x-ekran": "EkranAkcentu, próbki kolorów",
+    "placeholders": {"kod": {"type": "String", "example": "#3F6FB5"}}
+  },
+  "akcentWlasny": "Własny…",
+  "@akcentWlasny": {"description": "Przycisk otwierający okno wyboru własnego koloru", "x-ekran": "EkranAkcentu, próbki kolorów"},
+  "akcentSystem": "Kolor akcentu systemu",
+  "@akcentSystem": {"description": "Przełącznik: używaj koloru akcentu z systemu lub przeglądarki", "x-ekran": "EkranAkcentu"},
+  "akcentSystemBrak": "Ta platforma nie udostępnia aplikacji koloru akcentu systemu.",
+  "@akcentSystemBrak": {"description": "Informacja zamiast przełącznika, gdy system nie podaje koloru akcentu", "x-ekran": "EkranAkcentu"},
+  "akcentWariant": "Wariant palety",
+  "@akcentWariant": {"description": "Nagłówek wyboru wariantu algorytmu palety", "x-ekran": "EkranAkcentu"},
+  "akcentNazwaWariantu": "{wariant, select, tonalSpot{Stonowany} vibrant{Żywy} fidelity{Wierny} other{Inny}}",
+  "@akcentNazwaWariantu": {
+    "description": "Krótka nazwa wariantu palety na przycisku segmentowym; Wierny = paleta wierna wybranemu kolorowi",
+    "x-ekran": "EkranAkcentu, wariant",
+    "placeholders": {"wariant": {"type": "String", "x-wartosci": ["tonalSpot", "vibrant", "fidelity"]}}
+  },
+  "akcentKontrast": "Kontrast",
+  "@akcentKontrast": {"description": "Nagłówek wyboru poziomu kontrastu palety", "x-ekran": "EkranAkcentu"},
+  "akcentPoziom": "{poziom, select, standardowy{Standardowy} sredni{Średni} wysoki{Wysoki} other{Inny}}",
+  "@akcentPoziom": {
+    "description": "Nazwa poziomu kontrastu na przycisku segmentowym",
+    "x-ekran": "EkranAkcentu, kontrast",
+    "placeholders": {"poziom": {"type": "String", "x-wartosci": ["standardowy", "sredni", "wysoki"]}}
+  },
+  "akcentBezBarwy": "Ten kolor jest prawie szary. Wybrany wariant weźmie z niego tylko odcień, więc paleta wyjdzie kolorowa. Dla szarej palety wybierz wariant „Wierny”.",
+  "@akcentBezBarwy": {"description": "Ostrzeżenie, gdy wybrany kolor prawie nie ma barwy, a wariant palety go zabarwi", "x-ekran": "EkranAkcentu, ostrzeżenia"},
+  "akcentSlabyKontrast": "Słaby kontrast w {motyw, select, jasny{jasnym} ciemny{ciemnym} other{tym}} motywie: {para} ma {wartosc}:1, zalecane co najmniej {prog}:1.",
+  "@akcentSlabyKontrast": {
+    "description": "Ostrzeżenie o parze ról palety z kontrastem poniżej progu WCAG; para to nazwy ról z API (nie tłumacz)",
+    "x-ekran": "EkranAkcentu, ostrzeżenia",
+    "placeholders": {
+      "motyw": {"type": "String", "x-wartosci": ["jasny", "ciemny"]},
+      "para": {"type": "String", "example": "onPrimary / primary"},
+      "wartosc": {"type": "double", "format": "decimalPatternDigits", "optionalParameters": {"decimalDigits": 2}, "example": "4.47"},
+      "prog": {"type": "double", "format": "decimalPattern", "example": "4.5"}
+    }
+  },
+  "akcentPodglad": "Podgląd",
+  "@akcentPodglad": {"description": "Nagłówek części ekranu z przyciskami i kartami w wybranej palecie", "x-ekran": "EkranAkcentu"},
+  "akcentDialogTytul": "Własny kolor",
+  "@akcentDialogTytul": {"description": "Tytuł okna wyboru własnego koloru", "x-ekran": "okno Własny kolor"},
+  "akcentOdcien": "Odcień",
+  "@akcentOdcien": {"description": "Etykieta suwaka odcienia (0–360°)", "x-ekran": "okno Własny kolor"},
+  "akcentNasycenie": "Nasycenie",
+  "@akcentNasycenie": {"description": "Etykieta suwaka nasycenia koloru", "x-ekran": "okno Własny kolor"},
+  "akcentJasnosc": "Jasność",
+  "@akcentJasnosc": {"description": "Etykieta suwaka jasności koloru", "x-ekran": "okno Własny kolor"},
+  "skorkiTytul": "Skórki",
+  "@skorkiTytul": {"description": "Tytuł ekranu wyboru skórki (moduł 2.5); skórka = zestaw kolorów, zaokrągleń i odstępów aplikacji", "x-ekran": "EkranSkorek, pasek aplikacji"},
+  "skorkiWybor": "Skórka",
+  "@skorkiWybor": {"description": "Nagłówek listy dostępnych skórek", "x-ekran": "EkranSkorek"},
+  "skorkiPaletaUzytkownika": "Kolor akcentu z ustawień",
+  "@skorkiPaletaUzytkownika": {"description": "Podpis skórki, która bierze kolor akcentu wybrany przez użytkownika", "x-ekran": "EkranSkorek, lista skórek"},
+  "skorkiStalaPaleta": "Stały kolor marki {kolor}",
+  "@skorkiStalaPaleta": {
+    "description": "Podpis skórki ze stałym kolorem; kolor to zapis szesnastkowy",
+    "x-ekran": "EkranSkorek, lista skórek",
+    "placeholders": {"kolor": {"type": "String", "example": "#2E7D32"}}
+  },
+  "skorkiZAdresu": "Skórka z adresu",
+  "@skorkiZAdresu": {"description": "Nagłówek sekcji wczytywania skórki z pliku JSON w internecie", "x-ekran": "EkranSkorek"},
+  "skorkiAdres": "Adres pliku JSON (https)",
+  "@skorkiAdres": {"description": "Etykieta pola z adresem pliku skórki", "x-ekran": "EkranSkorek, skórka z adresu"},
+  "skorkiWczytaj": "Wczytaj",
+  "@skorkiWczytaj": {"description": "Przycisk pobierający skórkę spod podanego adresu", "x-ekran": "EkranSkorek, skórka z adresu"},
+  "skorkiBlad": "{kod, select, zlyJson{Plik nie jest obiektem JSON.} zlyTyp{Pole „{pole}” ma zły typ.} brakPola{Brak pola „{pole}”.} zlyKolor{Pole „{pole}” nie jest kolorem #RRGGBB.} zlaWartosc{Pole „{pole}” ma niedozwoloną wartość.} nieznanaWersja{Ta wersja aplikacji nie zna tego formatu skórki.} slabyKontrast{Za słaby kontrast: {pole}.} zlyAdres{Niedozwolony adres: {pole}. Użyj https.} bladSieci{Nie udało się pobrać pliku {pole}.} zaDuzy{Plik {pole} jest za duży.} zajeteId{Skórka o tym identyfikatorze już istnieje.} other{Błąd w pliku skórki.}}",
+  "@skorkiBlad": {
+    "description": "Opis błędu w pliku skórki; pole to miejsce w pliku JSON, nazwa pary ról albo adres (nie tłumacz)",
+    "x-ekran": "EkranSkorek, pod polem adresu",
+    "placeholders": {
+      "kod": {"type": "String", "x-wartosci": ["zlyJson", "zlyTyp", "brakPola", "zlyKolor", "zlaWartosc", "nieznanaWersja", "slabyKontrast", "zlyAdres", "bladSieci", "zaDuzy", "zajeteId"]},
+      "pole": {"type": "String", "example": "paleta.kolor"}
+    }
+  },
+  "skorkiPodglad": "Podgląd",
+  "@skorkiPodglad": {"description": "Nagłówek części ekranu z komponentami w wybranej skórce", "x-ekran": "EkranSkorek"},
+  "skorkiSzukaj": "Szukaj w projektach",
+  "@skorkiSzukaj": {"description": "Etykieta przykładowego pola wyszukiwania w podglądzie skórki", "x-ekran": "EkranSkorek, podgląd"},
+  "dostepnoscTytul": "Dostępność wyglądu",
+  "@dostepnoscTytul": {"description": "Tytuł ekranu z ustawieniami tekstu i kontrastu (moduł 2.6)", "x-ekran": "EkranDostepnosci, pasek aplikacji"},
+  "dostepnoscRozmiarTekstu": "Rozmiar tekstu",
+  "@dostepnoscRozmiarTekstu": {"description": "Nagłówek wyboru skali tekstu; także nazwa wiersza w części porównującej ustawienia", "x-ekran": "EkranDostepnosci"},
+  "dostepnoscJakWSystemie": "Jak w systemie",
+  "@dostepnoscJakWSystemie": {"description": "Opcja rozmiaru tekstu: aplikacja używa skali ustawionej w systemie", "x-ekran": "EkranDostepnosci, rozmiar tekstu"},
+  "dostepnoscWysokiKontrast": "Wysoki kontrast",
+  "@dostepnoscWysokiKontrast": {"description": "Przełącznik motywu o wyższym kontraście kolorów", "x-ekran": "EkranDostepnosci"},
+  "dostepnoscWysokiKontrastOpis": "Ciemniejszy tekst i wyraźniejsze krawędzie. Włączony także wtedy, gdy wysoki kontrast zgłasza system.",
+  "@dostepnoscWysokiKontrastOpis": {"description": "Podpis przełącznika wysokiego kontrastu", "x-ekran": "EkranDostepnosci, pod przełącznikiem"},
+  "dostepnoscPogrubienie": "Pogrubiony tekst",
+  "@dostepnoscPogrubienie": {"description": "Przełącznik grubszego kroju w całej aplikacji; także nazwa wiersza w części porównującej ustawienia", "x-ekran": "EkranDostepnosci"},
+  "dostepnoscStan": "System i aplikacja",
+  "@dostepnoscStan": {"description": "Nagłówek części, która porównuje ustawienia zgłoszone przez system z tymi, których używa aplikacja", "x-ekran": "EkranDostepnosci"},
+  "dostepnoscPorownanie": "System: {wSystemie} · aplikacja: {wAplikacji}",
+  "@dostepnoscPorownanie": {
+    "description": "Wartość ustawienia zgłoszona przez system i wartość, której używa aplikacja; obie są już sformatowane (procent albo tak/nie)",
+    "x-ekran": "EkranDostepnosci, system i aplikacja",
+    "placeholders": {
+      "wSystemie": {"type": "String", "example": "100%"},
+      "wAplikacji": {"type": "String", "example": "150%"}
+    }
+  },
+  "dostepnoscTakNie": "{wartosc, select, tak{włączony} other{wyłączony}}",
+  "@dostepnoscTakNie": {
+    "description": "Stan ustawienia wysokiego kontrastu albo pogrubienia",
+    "x-ekran": "EkranDostepnosci, system i aplikacja",
+    "placeholders": {
+      "wartosc": {"type": "String", "x-wartosci": ["tak", "nie"]}
+    }
+  },
+  "dostepnoscPodglad": "Podgląd",
+  "@dostepnoscPodglad": {"description": "Nagłówek części ekranu z przykładowymi przyciskami i kafelkami projektów", "x-ekran": "EkranDostepnosci"},
+  "goldenTytul": "Przegląd motywu",
+  "@goldenTytul": {"description": "Tytuł małego ekranu z przyciskami, polem i kartami, którego zdjęcia porównują testy golden (moduł 2.7)", "x-ekran": "EkranPrzegladu, pasek aplikacji"}
+}

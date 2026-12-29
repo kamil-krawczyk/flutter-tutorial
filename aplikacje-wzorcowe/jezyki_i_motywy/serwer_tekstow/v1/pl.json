@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "jezyk": "pl",
+  "wersja": 3,
+  "teksty": {
+    "serwerPowitanie": "Witaj w dzienniku zespołu! Nowość: zdarzenia z całego tygodnia",
+    "arbDodalZadania": "{rodzaj, select, zenski{{kto} dodała do tablicy {liczba, plural, one{jedno zadanie} few{{liczba} zadania} many{{liczba} zadań} other{{liczba} zadania}}} meski{{kto} dodał do tablicy {liczba, plural, one{jedno zadanie} few{{liczba} zadania} many{{liczba} zadań} other{{liczba} zadania}}} other{Ktoś dodał do tablicy {liczba, plural, one{jedno zadanie} few{{liczba} zadania} many{{liczba} zadań} other{{liczba} zadania}}}}",
+    "arbZamknalProjekt": "{kto} zamknął projekt {nazwa}",
+    "serwerNowyEkran": "Tego klucza ta wersja aplikacji nie zna"
+  }
+}

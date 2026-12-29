@@ -1,0 +1,7 @@
+# Plik: packages/taskboard_server/dart_test.yaml
+tags:
+  # Testy wymagające openssl (moduł 4.1); pominięcie: dart test -x tls
+  tls:
+  # Scenariusze całości i testy procesu (moduł 7.2); szybki przebieg:
+  # dart test -x integration
+  integration:

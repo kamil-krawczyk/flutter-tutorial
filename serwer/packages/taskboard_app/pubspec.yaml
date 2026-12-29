@@ -1,0 +1,27 @@
+# Plik: packages/taskboard_app/pubspec.yaml
+name: taskboard_app
+description: Aplikacja Flutter (desktop i web) do tablicy zadań.
+publish_to: none
+# Wersja wysyłana w x-app-version (moduł 6.1); po + numer kompilacji.
+version: 1.2.0+1
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  material_ui: ^1.1.0
+  taskboard_shared: ^0.1.0
+  web_socket_channel: ^3.0.3
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  stream_channel: ^2.1.4
+
+flutter:
+  uses-material-design: true

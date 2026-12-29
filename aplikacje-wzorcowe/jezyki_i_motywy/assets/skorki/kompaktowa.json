@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "kompaktowa",
+  "nazwa": {"pl": "Kompaktowa", "en": "Compact", "ar": "مضغوطة"},
+  "paleta": "uzytkownika",
+  "gestosc": "kompaktowa",
+  "odstepy": {"maly": 2, "sredni": 4, "duzy": 8},
+  "promienie": {"maly": 4, "duzy": 8},
+  "przyciski": "zaokraglone"
+}

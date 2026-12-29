@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Task board
+Name[pl]=Tablica zadań
+Name[ar]=لوحة المهام
+Comment=Projects and tasks, also offline
+Comment[pl]=Projekty i zadania, także bez sieci
+Exec=tablica
+Icon=pl.tutorial.tablica
+Terminal=false
+Categories=Office;ProjectManagement;
+StartupWMClass=pl.tutorial.tablica

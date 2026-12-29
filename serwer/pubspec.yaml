@@ -1,0 +1,16 @@
+# Plik: pubspec.yaml
+name: taskboard_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+workspace:
+  - packages/taskboard_shared
+  - packages/taskboard_server
+  - packages/taskboard_client
+  - packages/taskboard_idp
+  - packages/taskboard_app
+
+dev_dependencies:
+  lints: ^6.0.0

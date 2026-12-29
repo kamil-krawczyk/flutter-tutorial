@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "jezyk": "en",
+  "wersja": 3,
+  "teksty": {
+    "serwerPowitanie": "Welcome to the team log! New: events from the whole week",
+    "arbDodalZadania": "{rodzaj, select, nieznany{Someone added {liczba, plural, one{a task} other{{liczba} tasks}} to the board} other{{kto} added {liczba, plural, one{a task} other{{liczba} tasks}} to the board}}",
+    "arbZamknalProjekt": "{kto} closed the {nazwa} project",
+    "serwerNowyEkran": "This app version does not know this key"
+  }
+}

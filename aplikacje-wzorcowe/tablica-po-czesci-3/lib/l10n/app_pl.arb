@@ -1,0 +1,432 @@
+{
+  "@@locale": "pl",
+  "tytulAplikacji": "Tablica zadań",
+  "@tytulAplikacji": {
+    "description": "Tytuł karty przeglądarki"
+  },
+  "serwerTytul": "Serwer",
+  "@serwerTytul": {
+    "description": "Tytuł ekranu z informacjami o serwerze (moduł 2.1)"
+  },
+  "serwerAdres": "Adres: {adres}",
+  "@serwerAdres": {
+    "description": "Adres serwera z konfiguracji (moduł 2.1)",
+    "placeholders": {
+      "adres": {
+        "type": "String"
+      }
+    }
+  },
+  "serwerPolaczono": "Połączono z serwerem",
+  "@serwerPolaczono": {
+    "description": "Serwer odpowiedział na GET /api/info (moduł 2.1)"
+  },
+  "serwerWersjaApi": "Wersja API: {wersja}",
+  "@serwerWersjaApi": {
+    "description": "Wersja API podana przez serwer (moduł 2.1)",
+    "placeholders": {
+      "wersja": {
+        "type": "int"
+      }
+    }
+  },
+  "serwerCzas": "Czas serwera: {czas}",
+  "@serwerCzas": {
+    "description": "Czas serwera w strefie użytkownika (moduł 2.1)",
+    "placeholders": {
+      "czas": {
+        "type": "DateTime",
+        "format": "Hms"
+      }
+    }
+  },
+  "serwerBrakPolaczenia": "Nie udało się połączyć z serwerem",
+  "@serwerBrakPolaczenia": {
+    "description": "Błąd sieci przy sprawdzaniu serwera (moduł 2.1)"
+  },
+  "serwerBladOdpowiedzi": "Serwer odpowiedział błędem {status}",
+  "@serwerBladOdpowiedzi": {
+    "description": "Serwer odpowiedział kodem 4xx albo 5xx (moduł 2.1)",
+    "placeholders": {
+      "status": {
+        "type": "int"
+      }
+    }
+  },
+  "serwerSprawdzPonownie": "Sprawdź ponownie",
+  "@serwerSprawdzPonownie": {
+    "description": "Przycisk ponownego sprawdzenia połączenia (moduł 2.1)"
+  },
+  "odswiez": "Odśwież",
+  "@odswiez": {
+    "description": "Podpowiedź przycisku odświeżania listy"
+  },
+  "sprobujPonownie": "Spróbuj ponownie",
+  "@sprobujPonownie": {
+    "description": "Przycisk ponowienia po błędzie ładowania"
+  },
+  "bladSesjaWygasla": "Sesja wygasła. Zaloguj się ponownie.",
+  "@bladSesjaWygasla": {
+    "description": "Serwer odrzucił token (401) poza logowaniem (moduł 2.2)"
+  },
+  "logowanieTytul": "Logowanie",
+  "@logowanieTytul": {
+    "description": "Tytuł ekranu logowania (moduł 2.2)"
+  },
+  "logowanieEmail": "E-mail",
+  "@logowanieEmail": {
+    "description": "Pole adresu e-mail (moduł 2.2)"
+  },
+  "logowanieHaslo": "Hasło",
+  "@logowanieHaslo": {
+    "description": "Pole hasła (moduł 2.2)"
+  },
+  "logowanieZaloguj": "Zaloguj",
+  "@logowanieZaloguj": {
+    "description": "Przycisk logowania (moduł 2.2)"
+  },
+  "logowanieZleDane": "Zły e-mail lub hasło",
+  "@logowanieZleDane": {
+    "description": "Serwer odrzucił dane logowania (moduł 2.2)"
+  },
+  "projektyTytul": "Projekty",
+  "@projektyTytul": {
+    "description": "Tytuł ekranu listy projektów (moduł 2.2)"
+  },
+  "projektyWyloguj": "Wyloguj",
+  "@projektyWyloguj": {
+    "description": "Podpowiedź przycisku wylogowania (moduł 2.2)"
+  },
+  "projektyZalogowanoJako": "Zalogowano jako {email}",
+  "@projektyZalogowanoJako": {
+    "description": "Nad listą projektów (moduł 2.2)",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "projektyPusto": "Nie masz jeszcze żadnego projektu",
+  "@projektyPusto": {
+    "description": "Pusta lista projektów (moduł 2.2)"
+  },
+  "projektyRola": "{rola, select, owner{właściciel} editor{edytor} viewer{tylko odczyt} other{{rola}}}",
+  "@projektyRola": {"description": "Rola użytkownika w projekcie (moduł 2.2)", "placeholders": {"rola": {"type": "String", "x-wartosci": ["owner", "editor", "viewer"]}}},
+  "projektyBlad": "Nie udało się pobrać projektów",
+  "@projektyBlad": {
+    "description": "Błąd ładowania listy projektów (moduł 2.2)"
+  },
+  "zadaniaNowe": "Nowe zadanie",
+  "@zadaniaNowe": {
+    "description": "Pole tytułu nowego zadania (moduł 2.2)"
+  },
+  "zadaniaDodaj": "Dodaj",
+  "@zadaniaDodaj": {
+    "description": "Przycisk dodania zadania (moduł 2.2)"
+  },
+  "zadaniaUsun": "Usuń",
+  "@zadaniaUsun": {
+    "description": "Podpowiedź przycisku usuwania zadania (moduł 2.2)"
+  },
+  "zadaniaWiecej": "Pokaż więcej",
+  "@zadaniaWiecej": {
+    "description": "Przycisk następnej strony zadań (moduł 2.2)"
+  },
+  "zadaniaPusto": "Brak zadań w tym projekcie",
+  "@zadaniaPusto": {
+    "description": "Pusta lista zadań (moduł 2.2)"
+  },
+  "zadaniaBlad": "Nie udało się pobrać zadań",
+  "@zadaniaBlad": {
+    "description": "Błąd ładowania zadań projektu (moduł 2.2)"
+  },
+  "zadaniaKonflikt": "Ktoś właśnie zmienił to zadanie. Widzisz jego aktualny stan.",
+  "@zadaniaKonflikt": {
+    "description": "Konflikt wersji przy zmianie zadania (moduł 2.2)"
+  },
+  "zadaniaBrakProjektu": "Nie ma takiego projektu albo nie masz do niego dostępu",
+  "@zadaniaBrakProjektu": {
+    "description": "Adres /projekty/{id} wskazuje projekt spoza listy (moduł 2.3)"
+  },
+  "nawigacjaNieZnalezionoTytul": "Nie ma takiej strony",
+  "@nawigacjaNieZnalezionoTytul": {
+    "description": "Tytuł strony dla nieznanego adresu (moduł 2.3)"
+  },
+  "nawigacjaNieZnalezionoTresc": "Adres {adres} nie prowadzi do żadnego ekranu.",
+  "@nawigacjaNieZnalezionoTresc": {
+    "description": "Treść strony dla nieznanego adresu (moduł 2.3)",
+    "placeholders": {
+      "adres": {
+        "type": "String"
+      }
+    }
+  },
+  "nawigacjaDoProjektow": "Przejdź do projektów",
+  "@nawigacjaDoProjektow": {
+    "description": "Przycisk na stronie nieznanego adresu (moduł 2.3)"
+  },
+  "bladNiepoprawneDane": "Serwer odrzucił wpisane dane",
+  "@bladNiepoprawneDane": {
+    "description": "Błąd 422 bez pola formularza, przy którym można go pokazać (moduł 2.4)"
+  },
+  "bladZaStaraWersja": "Ta wersja aplikacji nie jest już obsługiwana",
+  "@bladZaStaraWersja": {
+    "description": "Błąd 426 (moduł 2.4)"
+  },
+  "bladBrakUprawnien": "Nie masz uprawnień do tej operacji",
+  "@bladBrakUprawnien": {
+    "description": "Błąd 403 (moduł 2.4)"
+  },
+  "bladNieZnaleziono": "Tego już nie ma na serwerze",
+  "@bladNieZnaleziono": {
+    "description": "Błąd 404 (moduł 2.4)"
+  },
+  "bladZaDuzoZapytan": "Za dużo prób. Odczekaj chwilę i spróbuj ponownie.",
+  "@bladZaDuzoZapytan": {
+    "description": "Błąd 429 (moduł 2.4)"
+  },
+  "bladSerwera": "Serwer ma kłopoty. Spróbuj ponownie później.",
+  "@bladSerwera": {
+    "description": "Błąd 5xx (moduł 2.4)"
+  },
+  "zadaniaTytulNiepoprawny": "Tytuł musi mieć od 1 do {max} znaków",
+  "@zadaniaTytulNiepoprawny": {
+    "description": "Serwer odrzucił tytuł zadania (422, moduł 2.4)",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "aktualizacjaTytul": "Potrzebna nowsza wersja",
+  "@aktualizacjaTytul": {
+    "description": "Tytuł ekranu po odpowiedzi 426 (moduł 2.4)"
+  },
+  "aktualizacjaTresc": "Serwer nie obsługuje już tej wersji aplikacji. Zainstaluj nowszą, żeby dalej pracować.",
+  "@aktualizacjaTresc": {
+    "description": "Treść ekranu po odpowiedzi 426 (moduł 2.4)"
+  },
+  "aktualizacjaTwojaWersja": "Twoja wersja: {wersja}",
+  "@aktualizacjaTwojaWersja": {
+    "description": "Wersja tej aplikacji (moduł 2.4)",
+    "placeholders": {
+      "wersja": {
+        "type": "String"
+      }
+    }
+  },
+  "aktualizacjaWymaganaWersja": "Wymagana co najmniej: {wersja}",
+  "@aktualizacjaWymaganaWersja": {
+    "description": "MIN_APP_VERSION serwera z GET /api/info (moduł 2.4)",
+    "placeholders": {
+      "wersja": {
+        "type": "String"
+      }
+    }
+  },
+  "zadaniaSynchronizuj": "Synchronizuj",
+  "@zadaniaSynchronizuj": {
+    "description": "Przycisk synchronizacji kopii zadań z serwerem (moduł 2.5)"
+  },
+  "zadaniaNiewyslane": "Czeka na wysłanie",
+  "@zadaniaNiewyslane": {
+    "description": "Podpis zadania, którego zmiana nie dotarła jeszcze na serwer (moduł 2.5)"
+  },
+  "zadaniaOczekujace": "{n, plural, =0{Wszystkie zmiany są na serwerze} one{1 zmiana czeka na wysłanie} few{{n} zmiany czekają na wysłanie} many{{n} zmian czeka na wysłanie} other{{n} zmiany czeka na wysłanie}}",
+  "@zadaniaOczekujace": {
+    "description": "Liczba zmian w kolejce, gdy synchronizacja się nie udała (moduł 2.5)",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "zadaniaKonflikty": "Ktoś zmienił te same zadania albo serwer odrzucił zmianę. Sprawdź listę.",
+  "@zadaniaKonflikty": {
+    "description": "Synchronizacja nadpisała cudze zmiany tych samych pól albo serwer odrzucił zmianę z kolejki (moduł 2.5)"
+  },
+  "zadaniaNaZywo": "Zmiany innych widać na bieżąco",
+  "@zadaniaNaZywo": {
+    "description": "Podpowiedź ikony: kanał na żywo działa (moduł 2.6)"
+  },
+  "zadaniaBezPolaczenia": "Brak połączenia na żywo. Łączę ponownie…",
+  "@zadaniaBezPolaczenia": {
+    "description": "Podpowiedź ikony: kanał na żywo zerwany albo jeszcze się łączy (moduł 2.6)"
+  },
+  "ustawieniaTytul": "Ustawienia",
+  "@ustawieniaTytul": {
+    "description": "Tytuł ekranu ustawień i podpowiedź przycisku na pasku (moduł 2.7)"
+  },
+  "ustawieniaJezyk": "Język",
+  "@ustawieniaJezyk": {
+    "description": "Nagłówek wyboru języka (moduł 2.7)"
+  },
+  "ustawieniaNazwaJezyka": "Polski",
+  "@ustawieniaNazwaJezyka": {
+    "description": "Nazwa tego języka zapisana w nim samym, na przycisku wyboru języka (moduł 2.7)"
+  },
+  "ustawieniaJakWSystemie": "Jak w systemie",
+  "@ustawieniaJakWSystemie": {
+    "description": "Język albo motyw taki jak w systemie lub przeglądarce (moduł 2.7)"
+  },
+  "ustawieniaMotyw": "Motyw",
+  "@ustawieniaMotyw": {
+    "description": "Nagłówek wyboru motywu (moduł 2.7)"
+  },
+  "ustawieniaMotywJasny": "Jasny",
+  "@ustawieniaMotywJasny": {
+    "description": "Motyw jasny (moduł 2.7)"
+  },
+  "ustawieniaMotywCiemny": "Ciemny",
+  "@ustawieniaMotywCiemny": {
+    "description": "Motyw ciemny (moduł 2.7)"
+  },
+  "ustawieniaFormaty": "Daty i liczby",
+  "@ustawieniaFormaty": {
+    "description": "Nagłówek podglądu formatów daty i liczby (moduł 2.7)"
+  },
+  "ustawieniaData": "Data",
+  "@ustawieniaData": {
+    "description": "Podpis przykładowej daty (moduł 2.7)"
+  },
+  "ustawieniaGodzina": "Godzina",
+  "@ustawieniaGodzina": {
+    "description": "Podpis przykładowej godziny (moduł 2.7)"
+  },
+  "ustawieniaLiczba": "Liczba",
+  "@ustawieniaLiczba": {
+    "description": "Podpis przykładowej liczby (moduł 2.7)"
+  },
+  "anuluj": "Anuluj",
+  "@anuluj": {
+    "description": "Przycisk zamykający dialog bez zmian (moduł 4.1)"
+  },
+  "zapisz": "Zapisz",
+  "@zapisz": {
+    "description": "Przycisk zapisu w dialogu (moduł 4.1)"
+  },
+  "projektyWylogowacTytul": "Wylogować?",
+  "@projektyWylogowacTytul": {
+    "description": "Tytuł pytania przed wylogowaniem, gdy zmiany czekają na wysłanie (moduł 4.1)"
+  },
+  "projektyWylogowacTresc": "{n, plural, one{1 zmiana nie dotarła na serwer. Po wylogowaniu przepadnie.} few{{n} zmiany nie dotarły na serwer. Po wylogowaniu przepadną.} many{{n} zmian nie dotarło na serwer. Po wylogowaniu przepadną.} other{{n} zmiany nie dotarło na serwer. Po wylogowaniu przepadną.}}",
+  "@projektyWylogowacTresc": {
+    "description": "Ile zmian zginie razem z lokalnymi kopiami (moduł 4.1)",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "szczegolyOtworz": "Szczegóły",
+  "@szczegolyOtworz": {
+    "description": "Podpowiedź przycisku otwierającego szczegóły zadania (moduł 4.1)"
+  },
+  "szczegolyWybierz": "Wybierz zadanie z listy",
+  "@szczegolyWybierz": {
+    "description": "Pusty panel szczegółów na szerokim oknie (moduł 4.1)"
+  },
+  "szczegolyBrakZadania": "Tego zadania nie ma w projekcie",
+  "@szczegolyBrakZadania": {
+    "description": "Adres wskazuje zadanie, którego nie ma w kopii projektu (moduł 4.1)"
+  },
+  "szczegolyZmienTytul": "Zmień tytuł",
+  "@szczegolyZmienTytul": {
+    "description": "Podpowiedź przycisku i tytuł dialogu zmiany tytułu (moduł 4.1)"
+  },
+  "szczegolyTytul": "Tytuł",
+  "@szczegolyTytul": {
+    "description": "Pole tytułu w dialogu (moduł 4.1)"
+  },
+  "szczegolyZrobione": "Zrobione",
+  "@szczegolyZrobione": {
+    "description": "Pole wyboru w szczegółach zadania (moduł 4.1)"
+  },
+  "szczegolyTermin": "Termin: {data}",
+  "@szczegolyTermin": {
+    "description": "Termin zadania (moduł 4.1)",
+    "placeholders": {
+      "data": {
+        "type": "DateTime",
+        "format": "yMMMMEEEEd"
+      }
+    }
+  },
+  "szczegolyBezTerminu": "Bez terminu",
+  "@szczegolyBezTerminu": {
+    "description": "Zadanie nie ma terminu (moduł 4.1)"
+  },
+  "szczegolyUstawTermin": "Ustaw termin",
+  "@szczegolyUstawTermin": {
+    "description": "Podpowiedź przycisku otwierającego kalendarz (moduł 4.1)"
+  },
+  "szczegolyUsunTermin": "Usuń termin",
+  "@szczegolyUsunTermin": {
+    "description": "Podpowiedź przycisku usuwającego termin (moduł 4.1)"
+  },
+  "szczegolyZmieniono": "Ostatnia zmiana na serwerze: {data}",
+  "@szczegolyZmieniono": {
+    "description": "Pole updatedAt zadania w strefie użytkownika (moduł 4.1)",
+    "placeholders": {
+      "data": {
+        "type": "DateTime",
+        "format": "yMMMMd"
+      }
+    }
+  },
+  "czlonkowieTytul": "Członkowie",
+  "@czlonkowieTytul": {
+    "description": "Tytuł ekranu członków projektu i podpowiedź przycisku na pasku (moduł 4.1)"
+  },
+  "czlonkowieTy": "{email} (ty)",
+  "@czlonkowieTy": {
+    "description": "Własny wiersz na liście członków (moduł 4.1)",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "czlonkowieEmail": "E-mail członka",
+  "@czlonkowieEmail": {
+    "description": "Pole adresu w formularzu dodania członka (moduł 4.1)"
+  },
+  "czlonkowieDodaj": "Dodaj",
+  "@czlonkowieDodaj": {
+    "description": "Przycisk dodania członka albo zmiany jego roli (moduł 4.1)"
+  },
+  "czlonkowieUsun": "Usuń z projektu",
+  "@czlonkowieUsun": {
+    "description": "Podpowiedź przycisku usuwania członka (moduł 4.1)"
+  },
+  "czlonkowieBlad": "Nie udało się pobrać członków",
+  "@czlonkowieBlad": {
+    "description": "Błąd ładowania listy członków (moduł 4.1)"
+  },
+  "czlonkowieBrakKonta": "Nie ma konta z takim adresem",
+  "@czlonkowieBrakKonta": {
+    "description": "Serwer odrzucił adres członka (422 przy polu email, moduł 4.1)"
+  },
+  "czlonkowieOstatniWlasciciel": "Projekt musi mieć co najmniej jednego właściciela",
+  "@czlonkowieOstatniWlasciciel": {"description": "Serwer nie pozwolił usunąć ani zdegradować ostatniego właściciela (409, moduł 4.1)"},
+  "ustawieniaAkcent": "Kolor akcentu",
+  "@ustawieniaAkcent": {"description": "Nagłówek wyboru koloru, z którego powstaje paleta aplikacji"},
+  "ustawieniaKolor": "{kolor, select, niebieski{niebieski} turkusowy{turkusowy} zielony{zielony} pomaranczowy{pomarańczowy} czerwony{czerwony} fioletowy{fioletowy} other{{kolor}}}",
+  "@ustawieniaKolor": {"description": "Nazwa koloru akcentu: podpowiedź kółka z kolorem i etykieta dla czytnika ekranu", "placeholders": {"kolor": {"type": "String", "x-wartosci": ["niebieski", "turkusowy", "zielony", "pomaranczowy", "czerwony", "fioletowy"]}}},
+  "ustawieniaAkcentSkorki": "Ta skórka ma własne kolory.",
+  "@ustawieniaAkcentSkorki": {"description": "Pod wyłączonym wyborem koloru akcentu, gdy wybrana skórka ma stałą paletę marki"},
+  "ustawieniaSkorka": "Skórka",
+  "@ustawieniaSkorka": {"description": "Nagłówek wyboru skórki: zestawu kolorów i kształtów"},
+  "ustawieniaNazwaSkorki": "{skorka, select, domyslna{Domyślna} ostra{Ostre narożniki} marka{Zielona Dolina (marka klienta)} other{{skorka}}}",
+  "@ustawieniaNazwaSkorki": {"description": "Nazwa skórki na liście wyboru; „Zielona Dolina” to nazwa własna klienta", "placeholders": {"skorka": {"type": "String", "x-wartosci": ["domyslna", "ostra", "marka"]}}},
+  "ustawieniaWiekszeKontrolki": "Większe kontrolki",
+  "@ustawieniaWiekszeKontrolki": {"description": "Przełącznik większych przycisków i pól"},
+  "ustawieniaWiekszeKontrolkiOpis": "Wyższe przyciski i pola, cele kliknięcia co najmniej 48 pikseli. Wygodniejsze na ekranie dotykowym.",
+  "@ustawieniaWiekszeKontrolkiOpis": {"description": "Podpis przełącznika większych kontrolek"},
+  "ustawieniaRozmiarTekstu": "Rozmiar tekstu",
+  "@ustawieniaRozmiarTekstu": {"description": "Nagłówek wyboru skali tekstu; opcje to „Jak w systemie” i procenty"},
+  "ustawieniaWysokiKontrast": "Wysoki kontrast",
+  "@ustawieniaWysokiKontrast": {"description": "Przełącznik motywu o wyższym kontraście kolorów"},
+  "ustawieniaWysokiKontrastOpis": "Ciemniejszy tekst i wyraźniejsze krawędzie. Włączony także wtedy, gdy wysoki kontrast zgłasza system.",
+  "@ustawieniaWysokiKontrastOpis": {"description": "Podpis przełącznika wysokiego kontrastu"}
+}

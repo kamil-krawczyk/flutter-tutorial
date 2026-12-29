@@ -1,0 +1,18 @@
+# Plik: packages/taskboard_client/pubspec.yaml
+name: taskboard_client
+description: Klient wiersza poleceń do ćwiczeń z serwerem tablicy zadań.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  args: ^2.7.0
+  http: ^1.6.0
+  taskboard_shared: ^0.1.0
+  web_socket_channel: ^3.0.3
+
+dev_dependencies:
+  test: ^1.25.6

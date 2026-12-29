@@ -1,0 +1,39 @@
+app-id: pl.tutorial.pulpit
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+command: pulpit
+finish-args:
+  # Okno: Wayland, a bez niego X11; grafika przez GPU.
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --share=ipc
+  - --device=dri
+  # Ikona w zasobniku (moduł 2.3): StatusNotifierItem przez D-Bus.
+  - --talk-name=org.kde.StatusNotifierWatcher
+  - --own-name=org.kde.*
+modules:
+  - name: pulpit
+    buildsystem: simple
+    build-commands:
+      - cp -a bundle /app/pulpit
+      - mkdir -p /app/bin
+      - ln -s /app/pulpit/pulpit /app/bin/pulpit
+      - install -Dm644 pl.tutorial.pulpit.desktop
+        /app/share/applications/pl.tutorial.pulpit.desktop
+      - install -Dm644 ikona.png
+        /app/share/icons/hicolor/256x256/apps/pl.tutorial.pulpit.png
+    sources:
+      - type: dir
+        path: ../../build/linux/arm64/release/bundle
+        dest: bundle
+        only-arches: [aarch64]
+      - type: dir
+        path: ../../build/linux/x64/release/bundle
+        dest: bundle
+        only-arches: [x86_64]
+      - type: file
+        path: pl.tutorial.pulpit.desktop
+      - type: file
+        path: ../../macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png
+        dest-filename: ikona.png

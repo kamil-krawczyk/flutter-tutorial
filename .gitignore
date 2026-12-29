@@ -1,0 +1,62 @@
+# System i edytory
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter / Dart / Pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+.widget_preview/
+
+# Linux / macOS / Xcode / Android build artifacts
+**/linux/flutter/ephemeral/
+**/Flutter/ephemeral/
+**/Pods/
+**/dgph
+**/xcuserdata/
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+
+# Symbolizacja i obfuskacja
+app.*.symbols
+app.*.map.json
+
+# Kod generowany: odtwarzają go `flutter gen-l10n` i `build_runner`
+app_localizations*.dart
+*.g.dart
+*.freezed.dart
+# Wyjątek: kod z Pigeona, którego te polecenia nie tworzą
+!zakladki_api.g.dart
+
+# Różnice z nieudanych testów golden
+**/failures/
+
+# Konfiguracja lokalna, dane uruchomieniowe i certyfikaty (serwer / moduł 4.1)
+/serwer/packages/*/data/
+certs/
+local.json
+*.db
+*.db-wal
+*.db-shm

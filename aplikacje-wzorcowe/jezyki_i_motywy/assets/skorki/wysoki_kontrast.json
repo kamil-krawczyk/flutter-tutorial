@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "wysoki-kontrast",
+  "nazwa": {"pl": "Wysoki kontrast", "en": "High contrast", "ar": "تباين عالٍ"},
+  "paleta": {"kolor": "#3F6FB5", "wariant": "tonalSpot", "kontrast": 1},
+  "przyciski": "zaokraglone"
+}

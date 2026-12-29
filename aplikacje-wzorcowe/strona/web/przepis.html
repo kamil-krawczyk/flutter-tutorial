@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>Zupa dyniowa – przepis</title>
+  <!-- Zwykła strona HTML (moduł 2.2). Flutter zajmuje tylko #kalkulator,
+       więc ten element musi mieć wysokość. -->
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+    #kalkulator { height: 64px; }
+  </style>
+</head>
+<body>
+  <h1>Zupa dyniowa</h1>
+  <p>Ten tekst i lista składników to zwykły HTML. Licznik porcji to
+    aplikacja Fluttera osadzona w jednym elemencie strony.</p>
+  <div id="kalkulator" data-porcje="4"></div>
+  <h2>Składniki</h2>
+  <ul id="skladniki">
+    <li><span data-ilosc="1">1</span> kg dyni</li>
+    <li><span data-ilosc="1">1</span> cebula</li>
+    <li><span data-ilosc="2">2</span> marchewki</li>
+    <li><span data-ilosc="1">1</span> l bulionu</li>
+  </ul>
+  <script>
+    const kalkulator = document.querySelector('#kalkulator');
+
+    // Flutter → strona: aplikacja wysyła zdarzenie „porcje” z liczbą w detail.
+    // data-ilosc to ilość na 4 porcje.
+    kalkulator.addEventListener('porcje', (zdarzenie) => {
+      for (const ilosc of document.querySelectorAll('[data-ilosc]')) {
+        const wartosc = ilosc.dataset.ilosc * zdarzenie.detail / 4;
+        ilosc.textContent = wartosc.toLocaleString('pl', { maximumFractionDigits: 2 });
+      }
+    });
+
+    // Konfiguracja dla flutter_bootstrap.js: rysuj w #kalkulator.
+    window.osadzenie = { config: { hostElement: kalkulator } };
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

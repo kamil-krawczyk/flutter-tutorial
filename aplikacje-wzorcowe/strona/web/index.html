@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Recipes that work offline too.">
+  <!-- Kolor paska tytułu (moduł 3.2): surface z motywu, jak background_color
+       w manifest.json. Pilnuje tego test/m3_2/manifest_test.dart. -->
+  <meta name="theme-color" content="#f9f9ff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Recipes">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Recipes</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Wydruk listy zakupów (moduł 2.1): na papier idzie tylko element #wydruk,
+       który aplikacja wstawia przed window.print(). Na ekranie jest ukryty. -->
+  <style>
+    #wydruk { display: none; }
+    @media print {
+      body:has(#wydruk) > :not(#wydruk) { display: none !important; }
+      #wydruk { display: block; }
+    }
+  </style>
+
+  <!-- Ekran ładowania (moduł 3.1): widać go od pierwszego bajtu strony do
+       pierwszej klatki Fluttera. Kolory to barwy motywu z lib/wspolne/motyw.dart
+       (surface, primary, onSurfaceVariant), jasne i ciemne; test
+       test/m3_1/ladowanie_test.dart pilnuje, żeby się zgadzały. -->
+  <style>
+    :root { --tlo: #f9f9ff; --akcent: #3f5f90; --tekst: #43474e; }
+    @media (prefers-color-scheme: dark) {
+      :root { --tlo: #111318; --akcent: #a9c7ff; --tekst: #c4c6cf; }
+    }
+    #ladowanie {
+      position: fixed; inset: 0;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+      background: var(--tlo); color: var(--tekst); font: 16px system-ui, sans-serif;
+    }
+    #ladowanie .kolko {
+      width: 36px; height: 36px; border-radius: 50%;
+      border: 4px solid transparent; border-top-color: var(--akcent);
+      animation: obrot 1s linear infinite;
+    }
+    @keyframes obrot { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div id="ladowanie" role="status">
+    <div class="kolko"></div>
+    <p id="ladowanie-tekst"></p>
+  </div>
+  <!-- Teksty ekranu ładowania: kopia kluczy rozmiarLadowanie* z lib/l10n/app_*.arb.
+       ARB przydaje się dopiero po starcie Darta, więc tu są powtórzone;
+       test test/m3_1/ladowanie_test.dart porównuje je z ARB. -->
+  <script type="application/json" id="teksty-ladowania">
+    {
+      "pl": {"pobieranie": "Pobieranie aplikacji…", "start": "Uruchamianie…"},
+      "en": {"pobieranie": "Downloading the app…", "start": "Starting…"}
+    }
+  </script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <!-- Skrypt strony, z którego korzysta aplikacja (moduł 2.1). Bez async:
+       wczyta się i wykona przed startem Fluttera. -->
+  <script src="kuchnia.js"></script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
